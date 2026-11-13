@@ -152,7 +152,7 @@ button { font: inherit; }
 .research-section .paper { margin-bottom: 22px; }
 .paper-reference { padding-left: .5in; text-indent: -.5in; line-height: 2; overflow-wrap: anywhere; }
 .paper-reference em { font-style: italic; }
-.paper-reference .paper-self-author { font-weight: 600; }
+.paper-reference .paper-self-author, .patent-inventors .paper-self-author { font-weight: 600; }
 .paper-note { margin: 4px 0 0 .5in; color: var(--muted); font-size: 14px; line-height: 1.6; }
 .paper {
   margin-bottom: 34px;
@@ -176,6 +176,15 @@ button { font: inherit; }
 .paper-figure-link span { display: block; margin-top: 8px; }
 .paper-thumbnail { display: block; width: 100%; height: auto; object-fit: contain; }
 .page-publications .site-main > .text-link { display: inline-block; margin-top: 28px; }
+.patent-section { margin-top: 44px; padding-top: 24px; border-top: 2px solid #b6c2d2; }
+.patent-section .section-heading { justify-content: flex-start; gap: 14px; margin-bottom: 12px; }
+.patent-note { margin-bottom: 24px; color: var(--muted); font-size: 14px; line-height: 1.65; }
+.patent { break-inside: avoid; }
+.patent + .patent { margin-top: 26px; }
+.patent h3 { font-size: 18px; line-height: 1.55; overflow-wrap: anywhere; }
+.patent-inventors, .patent-detail { margin-top: 7px; color: var(--muted); font-size: 14px; line-height: 1.7; overflow-wrap: anywhere; }
+.patent-inventors > span { color: var(--ink); }
+.patent-link { display: inline-flex; align-items: baseline; gap: 5px; margin-top: 9px; font-size: 14px; line-height: 1.6; }
 .muted { color: var(--muted); }
 .talk-row {
   display: grid;
@@ -226,7 +235,8 @@ button { font: inherit; }
   .section-heading { gap: 14px; margin-bottom: 18px; }
 
   .page-intro { margin-bottom: 30px; }
-  .research-section { margin-top: 32px; padding-top: 20px; }
+  .research-section, .patent-section { margin-top: 32px; padding-top: 20px; }
+  .patent h3 { font-size: 17px; }
   .research-section .section-heading { flex-wrap: wrap; gap: 4px 12px; }
   .paper-with-image { grid-template-columns: 1fr; gap: 16px; }
   .publication-list-with-figures > .paper:not(.paper-with-image) { margin-left: 0; }

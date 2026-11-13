@@ -138,7 +138,9 @@
       "detail": {
         "en": "Application published · Filed Jun. 6, 2025 · Beijing Institute of Technology",
         "zh": "发明公开 · 申请日：2025.06.06 · 申请人：北京理工大学"
-      }
+      },
+      "id": "chd-prediction",
+      "sort_date": "2025-06-06"
     },
     {
       "title": {
@@ -148,7 +150,11 @@
       "detail": {
         "en": "Granted Sep. 26, 2025 · ZL 2024 1 1489508.2 · CN 119475125 B",
         "zh": "已授权 · 授权日：2025.09.26 · ZL 2024 1 1489508.2 · CN 119475125 B"
-      }
+      },
+      "id": "respiratory-sounds",
+      "sort_date": "2025-09-26",
+      "inventors": "崔少泽，赵晨兴，邝俊伟，杨亮，颜志军",
+      "source_url": "https://patents.google.com/patent/CN119475125B/zh"
     },
     {
       "title": {
@@ -158,7 +164,9 @@
       "detail": {
         "en": "Application accepted · Filed Oct. 24, 2023 · Application No. 202311382381X",
         "zh": "申请受理 · 申请日：2023.10.24 · 申请号：202311382381X"
-      }
+      },
+      "id": "writing-feedback",
+      "sort_date": "2023-10-24"
     }
   ],
   "award": {

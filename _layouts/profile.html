@@ -76,6 +76,7 @@
       {% assign groups = 'review,working,journal,conference' | split: ',' %}
       <nav class="section-nav" aria-label="{{ t.publications }}">
         {% for group in groups %}{% assign papers = p.publications | where: 'group', group %}{% if papers.size > 0 %}<a href="#{{ group }}">{{ t[group] }}</a>{% endif %}{% endfor %}
+        {% if p.patents.size > 0 %}<a href="#patents">{{ t.patents }}</a>{% endif %}
       </nav>
       {% for group in groups %}
         {% assign papers = p.publications | where: 'group', group | sort: 'reference_sort' %}
@@ -91,6 +92,23 @@
         </section>
         {% endif %}
       {% endfor %}
+      {% if p.patents.size > 0 %}
+      {% assign patents = p.patents | sort: 'sort_date' | reverse %}
+      <section class="section patent-section" id="patents" aria-labelledby="patents-title">
+        <div class="section-heading"><h2 id="patents-title">{{ t.patents }}</h2><span class="count" aria-hidden="true">{{ patents.size }}</span></div>
+        <p class="patent-note">{{ t.patent_note }}</p>
+        <div class="patent-list">
+          {% for patent in patents %}
+          <article class="patent" id="patent-{{ patent.id }}">
+            <h3>{{ patent.title[lang] | escape }}</h3>
+            {% if patent.inventors %}<p class="patent-inventors"><span>{{ t.patent_inventors }}:</span> {{ patent.inventors | escape | replace: '杨亮', '<strong class="paper-self-author">杨亮</strong>' }}</p>{% endif %}
+            <p class="patent-detail">{{ patent.detail[lang] | escape }}</p>
+            {% if patent.source_url %}<a class="patent-link" href="{{ patent.source_url | escape }}">{{ t.patent_record }} <span aria-hidden="true">↗</span></a>{% endif %}
+          </article>
+          {% endfor %}
+        </div>
+      </section>
+      {% endif %}
       <a class="text-link" href="{{ p.scholar }}">Google Scholar </a>
     {% elsif page.kind == 'talks' %}<div class="talk-list">{% for talk in p.talks %}<article class="talk-row"><p class="date">{{ talk.date }}</p><div><p class="eyebrow">{{ talk.event }}</p><h2>{{ talk.title }}</h2><p class="muted">{{ talk.place[lang] }}</p></div></article>{% endfor %}</div>{% endif %}
   {% endif %}

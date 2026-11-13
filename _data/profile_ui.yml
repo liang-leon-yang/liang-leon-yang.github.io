@@ -34,7 +34,7 @@
     "methods": "Methods & broader interests",
     "methods_text": "Explainable AI · Large language models · Generative AI · Bayesian networks · Knowledge graphs",
     "topics": "Health analytics · FinTech · Misinformation governance · IoT sensor data",
-    "patent_note": "Contributing inventor; application and grant statuses follow the CV.",
+    "patent_note": "Contributing inventor on the following patents and applications; grant, publication, and acceptance statuses are listed with each record.",
     "record": "Research record",
     "news": "Updates",
     "news_details": "Details",
@@ -47,7 +47,9 @@
     "show_overview": "Read overview",
     "hide_overview": "Hide overview",
     "news_more": "More updates",
-    "news_less": "Fewer updates"
+    "news_less": "Fewer updates",
+    "patent_inventors": "Inventors",
+    "patent_record": "View patent record"
   },
   "zh": {
     "home": "首页",
@@ -84,7 +86,7 @@
     "methods": "研究方法与拓展主题",
     "methods_text": "可解释人工智能 · 大语言模型 · 生成式人工智能 · 贝叶斯网络 · 知识图谱",
     "topics": "健康分析 · 金融科技 · 错误信息治理 · 物联网传感数据",
-    "patent_note": "作为共同发明人参与；申请与授权状态依据简历整理。",
+    "patent_note": "作为共同发明人参与的专利及申请，分别列示各条记录的授权、公开与受理状态。",
     "record": "研究记录",
     "news": "最新动态",
     "news_details": "详情",
@@ -97,6 +99,8 @@
     "show_overview": "展开研究简介",
     "hide_overview": "收起研究简介",
     "news_more": "更多动态",
-    "news_less": "收起动态"
+    "news_less": "收起动态",
+    "patent_inventors": "发明人",
+    "patent_record": "查看专利记录"
   }
 }

@@ -36,14 +36,16 @@
     "text": {
       "en": "Our patent on respiratory sound classification using multi-view ensemble learning was granted (CN 119475125 B).",
       "zh": "参与发明的「一种基于多视图集成学习的呼吸音数据分类系统」获授权（CN 119475125 B）。"
-    }
+    },
+    "url": "/publications/#patent-respiratory-sounds"
   },
   {
     "date": "2025-06-06",
     "text": {
       "en": "Filed a patent application on explainable coronary heart disease prediction using LLM-based augmentation and causal Bayesian inference.",
       "zh": "参与申请基于 LLM 数据增强与因果贝叶斯推断的冠心病可解释性预测方法专利。"
-    }
+    },
+    "url": "/publications/#patent-chd-prediction"
   },
   {
     "date": "2024-12",
@@ -58,6 +60,7 @@
     "text": {
       "en": "Filed a patent application on a two-stage writing feedback method for mental health help-seekers.",
       "zh": "参与申请一种两阶段心理求助者写作反馈方法专利。"
-    }
+    },
+    "url": "/publications/#patent-writing-feedback"
   }
 ]
