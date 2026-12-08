@@ -345,6 +345,13 @@
             }
           },
           {
+            "id": "answer-enhanced-support",
+            "label": {
+              "en": "Identifying support needs from questions and answers",
+              "zh": "结合提问与回答识别社会支持需求"
+            }
+          },
+          {
             "id": "support",
             "label": {
               "en": "Implicit support needs · revision",
@@ -423,7 +430,7 @@
         "en": "Related studies in digital health, interpretable analytics, and platform behavior provide methodological and contextual foundations for this agenda.",
         "zh": "数字健康、可解释分析与平台行为等相关研究，为数字心理健康主线提供方法与情境上的基础。"
       },
-      "count": 10,
+      "count": 11,
       "groups": [
         {
           "title": {
@@ -458,6 +465,13 @@
               "label": {
                 "en": "LLM-guided Bayesian prediction",
                 "zh": "大语言模型引导的贝叶斯预测"
+              }
+            },
+            {
+              "id": "clear-cxr",
+              "label": {
+                "en": "Cross-view lesion alignment in chest X-rays",
+                "zh": "胸部 X 光影像的跨视图病灶对齐"
               }
             },
             {

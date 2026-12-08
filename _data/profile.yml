@@ -238,6 +238,48 @@
       "reference_sort": "kuang, j., yang, l., cui, s., & fan, w.  simulating a pseudo-answer to infer implicit social support needs in new questions: a gold-answer guided attentive contrastive learning approach"
     },
     {
+      "id": "answer-enhanced-support",
+      "group": "review",
+      "title": "Enhancing Social Support Need Identification in Online Health Communities through Answer-Enhanced Semi-Supervised Learning",
+      "authors": "Yang, L., Kuang, J., Cui, S., & Fan, W.",
+      "venue": "Decision Support Systems",
+      "year": "",
+      "detail": {
+        "en": "Submitted",
+        "zh": "已投稿"
+      },
+      "selected": false,
+      "role": {
+        "en": "",
+        "zh": ""
+      },
+      "citation": {
+        "title": "Enhancing social support need identification in online health communities through answer-enhanced semi-supervised learning"
+      },
+      "reference_sort": "yang, l., kuang, j., cui, s., & fan, w.  enhancing social support need identification in online health communities through answer-enhanced semi-supervised learning"
+    },
+    {
+      "id": "clear-cxr",
+      "group": "review",
+      "title": "CLEAR-CXR: Cross-view Lesion–Entity Alignment with Adaptive Refinement for Chest X-ray Diagnosis",
+      "authors": "Chen, Y.*, Yang, L.*, & Yan, Z.",
+      "venue": "Information Processing & Management",
+      "year": "",
+      "detail": {
+        "en": "Submitted",
+        "zh": "已投稿"
+      },
+      "selected": false,
+      "role": {
+        "en": "Co-first author",
+        "zh": "共同第一作者"
+      },
+      "citation": {
+        "title": "CLEAR-CXR: Cross-view lesion–entity alignment with adaptive refinement for chest X-ray diagnosis"
+      },
+      "reference_sort": "chen, y., yang, l., & yan, z.  clear-cxr: cross-view lesion–entity alignment with adaptive refinement for chest x-ray diagnosis"
+    },
+    {
       "id": "copd",
       "group": "review",
       "title": "An intelligent multi-view ensemble learning framework for chronic obstructive pulmonary disease risk assessment using respiratory sounds",
